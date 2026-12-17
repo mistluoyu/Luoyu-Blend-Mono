@@ -39,19 +39,6 @@
 
 ---
 
-## 效果预览
-
-> **截图占位区（供维护者补充）**：请启动本地预览页 `preview/index.html` 截取对比图，保存至仓库 `assets/` 目录后即可自动展示：
-> - `assets/preview-comparison.png`：建议尺寸 **`1600 × 900` px**（100% 缩放，展示 4 族同屏 2:1 标尺、框线表、连字与手写斜体）
-> - `assets/preview-hinted-vs-unhinted.png`：建议尺寸 **`1400 × 700` px**（1080P 屏幕 `12px / 13px` 下 Hinted vs Unhinted 细节局部放大对比）
-
-<!-- 放入截图后取消下方注释即可生效：
-![Luoyu Blend 4-Family Comparison](assets/preview-comparison.png)
-![Hinted vs Unhinted Sharpness Comparison](assets/preview-hinted-vs-unhinted.png)
--->
-
----
-
 ## 快速配置（复制即用）
 
 ### Windows 安装
