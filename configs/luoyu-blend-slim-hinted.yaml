@@ -1,0 +1,32 @@
+# Luoyu Blend Slim Hinted (Hinted, 0.5:1.0 Compact Ratio)
+# Ideal for 1080P / low-DPI displays needing crisp TrueType hinting and high code density.
+
+font:
+  family_name: "Luoyu Blend Slim Hinted"
+  ps_prefix: "LuoyuBlendSlimHinted"
+  version: "1.000"
+  group: "hinted"
+  hinted: true
+  description: "Luoyu Blend Slim Hinted (Hinted 0.5:1.0): Maple Mono SL NFMono + LXGW WenKai / ZhenKai 2:1 CJK monospace font."
+  url: "https://github.com/luoyu/Luoyu-Blend-Mono"
+  vendor_id: "LUOY"
+
+metrics:
+  upm: 1000
+  en_width: 500
+  cn_width: 1000
+  visual_scale: 1.00
+
+sources:
+  maple_slot: "slim_hinted"
+  cn_regular: "lxgw/LXGWWenKaiMonoGBScreen.ttf"
+  cn_medium: "lxgw/LXGWWenKaiMonoGBScreen.ttf"
+  cn_bold: "lxgw/LXGWZhenKaiSlabGB-Regular.ttf"
+
+styles:
+  - Regular
+  - Medium
+  - Italic
+  - MediumItalic
+  - Bold
+  - BoldItalic

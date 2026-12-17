@@ -1,0 +1,32 @@
+# Luoyu Blend (Unhinted, 0.6:1.2 Standard Ratio)
+# Ideal for 2K / 4K / Retina HiDPI displays with comfortable horizontal breathing room.
+
+font:
+  family_name: "Luoyu Blend"
+  ps_prefix: "LuoyuBlend"
+  version: "1.000"
+  group: "unhinted"
+  hinted: false
+  description: "Luoyu Blend (Unhinted 0.6:1.2): Maple Mono NFMono + LXGW WenKai / ZhenKai 2:1 CJK monospace font."
+  url: "https://github.com/luoyu/Luoyu-Blend-Mono"
+  vendor_id: "LUOY"
+
+metrics:
+  upm: 1000
+  en_width: 600
+  cn_width: 1200
+  visual_scale: 1.08
+
+sources:
+  maple_slot: "standard_unhinted"
+  cn_regular: "lxgw/LXGWWenKaiMonoGBScreen.ttf"
+  cn_medium: "lxgw/LXGWWenKaiMonoGBScreen.ttf"
+  cn_bold: "lxgw/LXGWZhenKaiSlabGB-Regular.ttf"
+
+styles:
+  - Regular
+  - Medium
+  - Italic
+  - MediumItalic
+  - Bold
+  - BoldItalic

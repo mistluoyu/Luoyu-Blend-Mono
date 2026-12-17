@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luoyu Blend — 4-Family Local Font QA & Comparison</title>
+  <style>
+    /* ======================== @font-face (dist/ttf/) ======================== */
+    /* 1. Luoyu Blend (Unhinted, 0.6:1.2) */
+    @font-face { font-family: 'Luoyu Blend'; src: url('../dist/ttf/LuoyuBlend/LuoyuBlend-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend'; src: url('../dist/ttf/LuoyuBlend/LuoyuBlend-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend'; src: url('../dist/ttf/LuoyuBlend/LuoyuBlend-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend'; src: url('../dist/ttf/LuoyuBlend/LuoyuBlend-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend'; src: url('../dist/ttf/LuoyuBlend/LuoyuBlend-MediumItalic.ttf') format('truetype'); font-weight: 500; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend'; src: url('../dist/ttf/LuoyuBlend/LuoyuBlend-BoldItalic.ttf') format('truetype'); font-weight: 700; font-style: italic; font-display: swap; }
+
+    /* 2. Luoyu Blend Slim (Unhinted, 0.5:1.0) */
+    @font-face { font-family: 'Luoyu Blend Slim'; src: url('../dist/ttf/LuoyuBlendSlim/LuoyuBlendSlim-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Slim'; src: url('../dist/ttf/LuoyuBlendSlim/LuoyuBlendSlim-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Slim'; src: url('../dist/ttf/LuoyuBlendSlim/LuoyuBlendSlim-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Slim'; src: url('../dist/ttf/LuoyuBlendSlim/LuoyuBlendSlim-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Slim'; src: url('../dist/ttf/LuoyuBlendSlim/LuoyuBlendSlim-MediumItalic.ttf') format('truetype'); font-weight: 500; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Slim'; src: url('../dist/ttf/LuoyuBlendSlim/LuoyuBlendSlim-BoldItalic.ttf') format('truetype'); font-weight: 700; font-style: italic; font-display: swap; }
+
+    /* 3. Luoyu Blend Hinted (Hinted, 0.6:1.2) */
+    @font-face { font-family: 'Luoyu Blend Hinted'; src: url('../dist/ttf/LuoyuBlendHinted/LuoyuBlendHinted-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Hinted'; src: url('../dist/ttf/LuoyuBlendHinted/LuoyuBlendHinted-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Hinted'; src: url('../dist/ttf/LuoyuBlendHinted/LuoyuBlendHinted-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Hinted'; src: url('../dist/ttf/LuoyuBlendHinted/LuoyuBlendHinted-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Hinted'; src: url('../dist/ttf/LuoyuBlendHinted/LuoyuBlendHinted-MediumItalic.ttf') format('truetype'); font-weight: 500; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Hinted'; src: url('../dist/ttf/LuoyuBlendHinted/LuoyuBlendHinted-BoldItalic.ttf') format('truetype'); font-weight: 700; font-style: italic; font-display: swap; }
+
+    /* 4. Luoyu Blend Slim Hinted (Hinted, 0.5:1.0) */
+    @font-face { font-family: 'Luoyu Blend Slim Hinted'; src: url('../dist/ttf/LuoyuBlendSlimHinted/LuoyuBlendSlimHinted-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Slim Hinted'; src: url('../dist/ttf/LuoyuBlendSlimHinted/LuoyuBlendSlimHinted-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Slim Hinted'; src: url('../dist/ttf/LuoyuBlendSlimHinted/LuoyuBlendSlimHinted-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Slim Hinted'; src: url('../dist/ttf/LuoyuBlendSlimHinted/LuoyuBlendSlimHinted-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Slim Hinted'; src: url('../dist/ttf/LuoyuBlendSlimHinted/LuoyuBlendSlimHinted-MediumItalic.ttf') format('truetype'); font-weight: 500; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'Luoyu Blend Slim Hinted'; src: url('../dist/ttf/LuoyuBlendSlimHinted/LuoyuBlendSlimHinted-BoldItalic.ttf') format('truetype'); font-weight: 700; font-style: italic; font-display: swap; }
+
+    :root {
+      --bg: #0f1117;
+      --surface: #171b24;
+      --surface-2: #1f2533;
+      --border: #2c3548;
+      --text: #e6edf7;
+      --muted: #8b97ad;
+      --accent: #7aa2f7;
+      --accent-2: #9ece6a;
+      --warn: #e0af68;
+      --comment: #737aa2;
+      --kw: #bb9af7;
+      --str: #9ece6a;
+      --fn: #7aa2f7;
+      --num: #ff9e64;
+      --preview-size: 14px;
+      --preview-lh: 1.65;
+    }
+
+    body.light {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --surface-2: #eef2f8;
+      --border: #d7dfec;
+      --text: #1c2434;
+      --muted: #5c687d;
+      --accent: #2f5fd0;
+      --accent-2: #2f7d32;
+      --warn: #b26a00;
+      --comment: #6a737d;
+      --kw: #6f42c1;
+      --str: #22863a;
+      --fn: #005cc5;
+      --num: #d73a49;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.5;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+    }
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-group {
+      display: inline-flex;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .btn-group button, .toggle-btn {
+      background: transparent;
+      color: var(--text);
+      border: none;
+      padding: 6px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .btn-group button + button {
+      border-left: 1px solid var(--border);
+    }
+
+    .btn-group button.active, .toggle-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .toggle-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+
+    main {
+      max-width: 1720px;
+      margin: 0 auto;
+      padding: 18px 20px 48px;
+    }
+
+    .notice {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .notice code {
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-family: 'Luoyu Blend', monospace;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .grid.mode-hint { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid.mode-single { grid-template-columns: 1fr; }
+
+    @media (max-width: 1080px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card.hidden { display: none; }
+
+    .card-header {
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-title {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .badges {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .badge.hinted { color: var(--accent-2); border-color: color-mix(in srgb, var(--accent-2) 50%, var(--border)); }
+    .badge.unhinted { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 50%, var(--border)); }
+    .badge.slim { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 50%, var(--border)); }
+
+    .card-body {
+      padding: 14px;
+      font-size: var(--preview-size);
+      line-height: var(--preview-lh);
+      font-variant-ligatures: contextual common-ligatures;
+      font-feature-settings: "calt" 1, "liga" 1;
+      overflow-x: auto;
+    }
+
+    body.no-ligatures .card-body {
+      font-variant-ligatures: none;
+      font-feature-settings: "calt" 0, "liga" 0;
+    }
+
+    .section-label {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin: 14px 0 6px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .section-label:first-child { margin-top: 0; }
+
+    pre.sample {
+      margin: 0;
+      font-family: inherit;
+      font-size: inherit;
+      line-height: inherit;
+      white-space: pre;
+      tab-size: 4;
+    }
+
+    .kw { color: var(--kw); }
+    .fn { color: var(--fn); }
+    .str { color: var(--str); }
+    .num { color: var(--num); }
+    .cm { color: var(--comment); font-style: italic; }
+
+    .w-400 { font-weight: 400; font-style: normal; }
+    .w-500 { font-weight: 500; font-style: normal; }
+    .w-700 { font-weight: 700; font-style: normal; }
+    .w-400i { font-weight: 400; font-style: italic; }
+    .w-500i { font-weight: 500; font-style: italic; }
+    .w-700i { font-weight: 700; font-style: italic; }
+
+    .prompt-bar {
+      background: var(--surface-2);
+      border-radius: 6px;
+      padding: 6px 10px;
+      margin-top: 4px;
+      white-space: pre;
+      overflow-x: auto;
+    }
+    .p-blue { color: #7aa2f7; }
+    .p-green { color: #9ece6a; }
+    .p-yellow { color: #e0af68; }
+    .p-purple { color: #bb9af7; }
+    .p-cyan { color: #7dcfff; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <h1>Luoyu Blend — 本地可视化对比验收台</h1>
+      <p>Maple Mono (NFMono 1x) + 霞鹜文楷屏幕阅读版 / 霞鹜臻楷 · 双宽度 × 双分辨率</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="btn-group" id="size-group" title="切换字号">
+        <button data-size="12px">12px</button>
+        <button data-size="13px">13px</button>
+        <button data-size="14px" class="active">14px</button>
+        <button data-size="16px">16px</button>
+      </div>
+
+      <div class="btn-group" id="view-group" title="切换对比视图">
+        <button data-view="all" class="active">4 族全览</button>
+        <button data-view="std-hint">0.6 锐利度对比</button>
+        <button data-view="slim-hint">0.5 锐利度对比</button>
+        <button data-view="density-unhint">Unhinted 密度对比</button>
+        <button data-view="density-hint">Hinted 密度对比</button>
+      </div>
+
+      <button class="toggle-btn active" id="lig-toggle">连字 calt: 开</button>
+      <button class="toggle-btn" id="theme-toggle">切换浅色</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="notice">
+      <strong>验收提示：</strong>请在项目根目录运行 <code>uv run python -m http.server 8000</code> 后访问
+      <code>http://localhost:8000/preview/index.html</code>（勿直接用 <code>file://</code> 打开）。
+      在 <strong>12px / 13px</strong> 下重点对比 <strong>Hinted</strong> 与 <strong>Unhinted</strong> 的笔画锐度，并检查所有竖线 <code>|</code>、框线 <code>┌─┬─┐</code> 与 Nerd Font 图标列是否严格齐平。
+    </div>
+
+    <div class="grid" id="cards-grid"></div>
+  </main>
+
+  <script>
+    const FAMILIES = [
+      {
+        id: 'std-unhint',
+        name: 'Luoyu Blend',
+        ratio: '0.6 : 1.2 (600/1200)',
+        mode: 'Unhinted',
+        scale: 'CJK 1.08x',
+        scene: '2K/4K 舒展版',
+        badges: [
+          { text: 'Unhinted · 2K/4K', cls: 'unhinted' },
+          { text: '0.6 : 1.2 舒展', cls: '' },
+        ],
+      },
+      {
+        id: 'std-hint',
+        name: 'Luoyu Blend Hinted',
+        ratio: '0.6 : 1.2 (600/1200)',
+        mode: 'Hinted',
+        scale: 'CJK 1.08x',
+        scene: '1080P 舒展锐利版',
+        badges: [
+          { text: 'Hinted · 1080P', cls: 'hinted' },
+          { text: '0.6 : 1.2 舒展', cls: '' },
+        ],
+      },
+      {
+        id: 'slim-unhint',
+        name: 'Luoyu Blend Slim',
+        ratio: '0.5 : 1.0 (500/1000)',
+        mode: 'Unhinted',
+        scale: 'CJK 1.00x',
+        scene: '2K/4K 紧凑版',
+        badges: [
+          { text: 'Unhinted · 2K/4K', cls: 'unhinted' },
+          { text: '0.5 : 1.0 紧凑', cls: 'slim' },
+        ],
+      },
+      {
+        id: 'slim-hint',
+        name: 'Luoyu Blend Slim Hinted',
+        ratio: '0.5 : 1.0 (500/1000)',
+        mode: 'Hinted',
+        scale: 'CJK 1.00x',
+        scene: '1080P 紧凑锐利版',
+        badges: [
+          { text: 'Hinted · 1080P', cls: 'hinted' },
+          { text: '0.5 : 1.0 紧凑', cls: 'slim' },
+        ],
+      },
+    ];
+
+    function buildSampleHTML() {
+      return `
+        <div class="section-label">1. 严格 2:1 对齐标尺 &amp; NFMono 单格图标</div>
+        <pre class="sample">|01|23|45|67|89|ab|cd|ef|gh|ij|kl|mn|op|qr|st|
+|严|格|二|比|一|中|英|文|完|美|等|宽|对|齐|尺|
+|A0|1!|2@|3#|4$|5%|6^|7&amp;|8*|9(|0)|-+|==|[]|{}|
+| \uE0A0| \uF015| \uE73C| \uF120| \uE702| \uE718| \uE7A8| \uF07B| \uF489| \uF113| \uE62B| \uF023| \uF00C| \uF00D| \uE0B0|</pre>
+
+        <div class="section-label">2. Unicode 框线表 &amp; Markdown 表格</div>
+        <pre class="sample">┌──────────────┬───────────┬──────────────────┐
+│ 模块 Module  │ 状态 Stat │ 说明 Description │
+├──────────────┼───────────┼──────────────────┤
+│ Maple Mono   │  [OK] 1x  │ 英文/连字/斜体   │
+│ 霞鹜文楷/臻  │  [OK] 2x  │ 常规/粗体中文    │
+│ NFMono Icons │  [OK] 1x  │ 单格零裁切对齐   │
+└──────────────┴───────────┴──────────────────┘
+
+| 字体版本 | 宽度比 | 推荐分辨率 |
+| -------- | ------ | ---------- |
+| Standard | 0.6:1.2 | 舒展阅读   |
+| Slim     | 0.5:1.0 | 紧凑分屏   |</pre>
+
+        <div class="section-label">3. 编程连字 (calt) &amp; 手写风格斜体 (Italic)</div>
+        <pre class="sample"><span class="cm">// 手写斜体注释: Quick brown fox jumps over 0O1lI — 落羽混排</span>
+<span class="kw">const</span> <span class="fn">verifyRatio</span> = (en: <span class="kw">number</span>, cn: <span class="kw">number</span>): <span class="kw">boolean</span> => {
+  <span class="kw">const</span> ok = cn === en * <span class="num">2</span> &amp;&amp; en !== <span class="num">0</span> &amp;&amp; en &gt;= <span class="num">500</span> &amp;&amp; en &lt;= <span class="num">600</span>;
+  <span class="kw">return</span> ok != <span class="kw">false</span> ? <span class="str">"对齐完美 -> 2:1"</span> !== <span class="str">""</span> : <span class="kw">false</span>;
+};
+<span class="cm">/* Ligatures: -&gt; =&gt; === !== != &lt;= &gt;= :: ::=&gt; &lt;!-- --&gt; |= |&gt; ?? ?. */</span></pre>
+
+        <div class="section-label">4. Nerd Font 终端提示符 (NFMono 网格对齐)</div>
+        <div class="prompt-bar"><span class="p-blue">\uF015 ~/Luoyu-Blend-Mono</span> <span class="p-purple">\uE0A0 main</span> <span class="p-green">\uE73C py3.14</span> <span class="p-yellow">\uF120 uv run scripts/verify.py</span>
+<span class="p-cyan">\uE0B0</span> <span class="p-green">PASS</span> 24/24 subfonts verified · 零错位 · 零裁切</div>
+
+        <div class="section-label">5. 六字重对比 (Regular / Medium / Bold + Italic)</div>
+        <pre class="sample"><span class="w-400">Regular 400       AaBbCc 012345 -&gt; 永和九年，岁在癸丑，霞鹜文楷</span>
+<span class="w-500">Medium  500       AaBbCc 012345 -&gt; 永和九年，岁在癸丑，屏幕阅读</span>
+<span class="w-700">Bold    700       AaBbCc 012345 -&gt; 永和九年，岁在癸丑，霞鹜臻楷</span>
+<span class="w-400i">Italic  400       AaBbCc 012345 =&gt; Cursive Italic 手写斜体注释</span>
+<span class="w-500i">MediumItalic 500  AaBbCc 012345 =&gt; Cursive Medium Italic 稍粗斜体</span>
+<span class="w-700i">BoldItalic   700  AaBbCc 012345 =&gt; Cursive Bold Italic 臻楷粗斜体</span></pre>
+      `;
+    }
+
+    const grid = document.getElementById('cards-grid');
+    FAMILIES.forEach(fam => {
+      const card = document.createElement('section');
+      card.className = 'card';
+      card.dataset.id = fam.id;
+      card.innerHTML = `
+        <div class="card-header">
+          <div>
+            <div class="card-title">${fam.name}</div>
+          </div>
+          <div class="badges">
+            ${fam.badges.map(b => `<span class="badge ${b.cls}">${b.text}</span>`).join('')}
+            <span class="badge">${fam.ratio}</span>
+          </div>
+        </div>
+        <div class="card-body" style="font-family: '${fam.name}', monospace;">
+          ${buildSampleHTML()}
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+
+    // Font size controls
+    document.getElementById('size-group').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-size]');
+      if (!btn) return;
+      document.documentElement.style.setProperty('--preview-size', btn.dataset.size);
+      document.querySelectorAll('#size-group button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+
+    // View filter controls
+    const VIEW_MAP = {
+      'all': ['std-unhint', 'std-hint', 'slim-unhint', 'slim-hint'],
+      'std-hint': ['std-unhint', 'std-hint'],
+      'slim-hint': ['slim-unhint', 'slim-hint'],
+      'density-unhint': ['std-unhint', 'slim-unhint'],
+      'density-hint': ['std-hint', 'slim-hint'],
+    };
+
+    document.getElementById('view-group').addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-view]');
+      if (!btn) return;
+      const visible = new Set(VIEW_MAP[btn.dataset.view]);
+      document.querySelectorAll('.card').forEach(c => {
+        c.classList.toggle('hidden', !visible.has(c.dataset.id));
+      });
+      document.querySelectorAll('#view-group button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+
+    // Ligature toggle
+    const ligBtn = document.getElementById('lig-toggle');
+    ligBtn.addEventListener('click', () => {
+      const off = document.body.classList.toggle('no-ligatures');
+      ligBtn.classList.toggle('active', !off);
+      ligBtn.textContent = off ? '连字 calt: 关' : '连字 calt: 开';
+    });
+
+    // Theme toggle
+    const themeBtn = document.getElementById('theme-toggle');
+    themeBtn.addEventListener('click', () => {
+      const isLight = document.body.classList.toggle('light');
+      themeBtn.textContent = isLight ? '切换深色' : '切换浅色';
+    });
+  </script>
+</body>
+</html>

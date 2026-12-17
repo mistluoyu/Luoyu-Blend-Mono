@@ -1,0 +1,14 @@
+[project]
+name = "luoyu-blend-mono"
+version = "1.0.0"
+description = "Luoyu Blend: Maple Mono (NFMono) + LXGW WenKai / ZhenKai merged 2:1 CJK monospace font builder"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fonttools>=4.55.0",
+    "pyyaml>=6.0",
+    "requests>=2.31.0",
+]
+
+[tool.uv]
+package = false
